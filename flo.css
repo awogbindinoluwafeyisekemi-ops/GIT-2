@@ -1,0 +1,78 @@
+body{
+    background-color: black;
+   font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.cont1{
+     background-color: grey;
+    height: 300px;
+    width: 650px;
+    border-radius: 50px;
+}
+
+.cont2{
+     background-color: grey;
+    height: 300px;
+    width: 650px;
+    border-radius: 50px;
+}
+
+.cont3{
+     background-color: grey;
+    height: 300px;
+    width: 650px;
+    border-radius: 50px;
+}
+
+.cont4{
+     background-color: grey;
+    height: 300px;
+    width: 650px;
+    border-radius: 50px;
+}
+
+.cont5{
+     background-color: grey;
+    height: 300px;
+    width: 650px;
+    border-radius: 50px;
+}
+
+.cont6{
+     background-color: grey;
+    height: 300px;
+    width: 650px;
+    border-radius: 50px;
+}
+
+.flex{
+    display: flex;
+    gap: 50px;
+}
+
+.flexx{
+   display: flex;
+    gap: 50px;
+    margin-top: 20px;
+}  
+
+.title{
+    color: whitesmoke;
+    text-align: center;
+    font-size:70px;
+    font-weight: bolder;
+    padding-bottom: 20px;
+}
+h1{
+    text-align: center;
+    color: white;
+    padding-right: 30px;
+    padding-bottom: 20px;
+}
+
+.bruu{
+    color: whitesmoke;
+    margin-left: 30px;
+    font-size: x-large;
+    font-weight: lighter;
+}
